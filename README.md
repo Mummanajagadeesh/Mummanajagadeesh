@@ -1,4 +1,4 @@
-# হ্যালো বিশ্ব! I'm [Jagadeesh](https://mummanajagadeesh.github.io/). <!-- updated: 2026-12-04 12:26:44 IST -->
+# こんにちは、世界！ I'm [Jagadeesh](https://mummanajagadeesh.github.io/). <!-- updated: 2026-12-04 21:09:06 IST -->
 
 <!--# こんにちは、世界！これは [Jagadeesh](https://mummanajagadeesh.github.io/) です。-->
 
