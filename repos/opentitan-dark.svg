@@ -26,45 +26,51 @@
   <text x="356" y="87" class="meta">Rust</text>
   <circle class="lang-dot" cx="16" cy="105" fill="#76d275" />
   <text x="26" y="109" class="meta">Starlark</text>
-  <circle class="lang-dot" cx="126" cy="105" fill="#cccccc" />
-  <text x="136" y="109" class="meta">Emacs</text>
+  <circle class="lang-dot" cx="126" cy="105" fill="#f0c040" />
+  <text x="136" y="109" class="meta">Smarty</text>
   <circle class="lang-dot" cx="236" cy="105" fill="#cccccc" />
-  <text x="246" y="109" class="meta">Lisp</text>
-  <circle class="lang-dot" cx="346" cy="105" fill="#f34b7d" />
-  <text x="356" y="109" class="meta">C++</text>
-  <circle class="lang-dot" cx="16" cy="127" fill="#f0c040" />
-  <text x="26" y="131" class="meta">Smarty</text>
+  <text x="246" y="109" class="meta">Emacs</text>
+  <circle class="lang-dot" cx="346" cy="105" fill="#cccccc" />
+  <text x="356" y="109" class="meta">Lisp</text>
+  <circle class="lang-dot" cx="16" cy="127" fill="#f34b7d" />
+  <text x="26" y="131" class="meta">C++</text>
   <circle class="lang-dot" cx="126" cy="127" fill="#6E4C13" />
   <text x="136" y="131" class="meta">Assembly</text>
   <circle class="lang-dot" cx="236" cy="127" fill="#e4cc98" />
   <text x="246" y="131" class="meta">Tcl</text>
-  <circle class="lang-dot" cx="346" cy="127" fill="#89e051" />
-  <text x="356" y="131" class="meta">Shell</text>
-  <circle class="lang-dot" cx="16" cy="149" fill="#e34c26" />
-  <text x="26" y="153" class="meta">HTML</text>
-  <circle class="lang-dot" cx="126" cy="149" fill="#00ADD8" />
-  <text x="136" y="153" class="meta">Go</text>
+  <circle class="lang-dot" cx="346" cy="127" fill="#e34c26" />
+  <text x="356" y="131" class="meta">HTML</text>
+  <circle class="lang-dot" cx="16" cy="149" fill="#89e051" />
+  <text x="26" y="153" class="meta">Shell</text>
+  <circle class="lang-dot" cx="126" cy="149" fill="#cccccc" />
+  <text x="136" y="153" class="meta">Linker</text>
   <circle class="lang-dot" cx="236" cy="149" fill="#cccccc" />
-  <text x="246" y="153" class="meta">Template</text>
-  <circle class="lang-dot" cx="346" cy="149" fill="#cccccc" />
-  <text x="356" y="153" class="meta">Linker</text>
+  <text x="246" y="153" class="meta">Script</text>
+  <circle class="lang-dot" cx="346" cy="149" fill="#00ADD8" />
+  <text x="356" y="153" class="meta">Go</text>
   <circle class="lang-dot" cx="16" cy="171" fill="#cccccc" />
-  <text x="26" y="175" class="meta">Script</text>
+  <text x="26" y="175" class="meta">Template</text>
   <circle class="lang-dot" cx="126" cy="171" fill="#663399" />
   <text x="136" y="175" class="meta">CSS</text>
   <circle class="lang-dot" cx="236" cy="171" fill="#f7931e" />
   <text x="246" y="175" class="meta">Handlebars</text>
   <circle class="lang-dot" cx="346" cy="171" fill="#f1e05a" />
   <text x="356" y="175" class="meta">JavaScript</text>
-  <circle class="lang-dot" cx="16" cy="193" fill="#427819" />
-  <text x="26" y="197" class="meta">Makefile</text>
-  <circle class="lang-dot" cx="126" cy="193" fill="#b2b7f8" />
-  <text x="136" y="197" class="meta">Verilog</text>
-  <circle class="lang-dot" cx="236" cy="193" fill="#384d54" />
-  <text x="246" y="197" class="meta">Dockerfile</text>
-  <circle class="lang-dot" cx="346" cy="193" fill="#7e7eff" />
-  <text x="356" y="197" class="meta">Nix</text>
-  <circle class="lang-dot" cx="16" cy="215" fill="#1a5f91" />
-  <text x="26" y="219" class="meta">Stata</text>
+  <circle class="lang-dot" cx="16" cy="193" fill="#140f46" />
+  <text x="26" y="197" class="meta">CodeQL</text>
+  <circle class="lang-dot" cx="126" cy="193" fill="#427819" />
+  <text x="136" y="197" class="meta">Makefile</text>
+  <circle class="lang-dot" cx="236" cy="193" fill="#b2b7f8" />
+  <text x="246" y="197" class="meta">Verilog</text>
+  <circle class="lang-dot" cx="346" cy="193" fill="#384d54" />
+  <text x="356" y="197" class="meta">Dockerfile</text>
+  <circle class="lang-dot" cx="16" cy="215" fill="#7e7eff" />
+  <text x="26" y="219" class="meta">Nix</text>
+  <circle class="lang-dot" cx="126" cy="215" fill="#1a5f91" />
+  <text x="136" y="219" class="meta">Stata</text>
+  <circle class="lang-dot" cx="236" cy="215" fill="#cccccc" />
+  <text x="246" y="219" class="meta">Filebench</text>
+  <circle class="lang-dot" cx="346" cy="215" fill="#cccccc" />
+  <text x="356" y="219" class="meta">WML</text>
   <text x="484" y="242" text-anchor="end" class="meta">⭐ 0 star(s)</text>
 </svg>
